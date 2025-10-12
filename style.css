@@ -1,0 +1,59 @@
+/* Style sheet for every page in the website */
+body {
+    font-family: Verdana, serif; /* font I chose in A4 */
+    background-color: #C2C6AF;              
+    margin: 20px;                           
+    color: #113313;
+}
+
+
+.small-image {
+    width: 10%; /* Shrinking an image to 10% of its original size */
+    height: auto; /* Avoid distortion */
+}
+
+.medium-image {
+    width: 30%; /* Shrinking an image to 30% of its original size */
+    height: auto; /* Avoid distortion */
+}
+
+
+a {
+    color: #394BC2;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Navigation bar */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    background-color: #394BC2;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #6F86A9;
+}
+
+/* cool layout for travel page */
+.travel-layout {
+    display: flex;               
+    flex-wrap: wrap;
+    gap: 20px;
+}
